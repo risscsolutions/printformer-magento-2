@@ -1,5 +1,17 @@
 # Changelog
 
+## [101.7.8](https://github.com/risscsolutions/printformer-magento-2/compare/v101.7.5...v101.7.8) (2026-12-04)
+
+
+### Bug Fixes
+
+* **security:** fix stored XSS and sensitive data exposure in admin history log
+* **security:** enable TLS certificate verification for outbound API requests
+* **security:** add missing ACL checks for customer group rights
+* **security:** require authentication for Printformer callback endpoints
+* **security:** add ownership check for draft deletion and PDF download
+* **security:** fix SQL injection in product relation update
+
 ## [101.7.5](https://github.com/risscsolutions/printformer-magento-2/compare/v101.7.3...v101.7.5) (2026-11-16)
 
 
